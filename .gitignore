@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+signenv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML / TensorFlow large files
+*.h5
+*.pt
+*.onnx
+*.exe
+*.zip
+*.csv
+
+# OS files
+Thumbs.db
+.DS_Store
